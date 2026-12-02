@@ -53,6 +53,7 @@ Web (the site in the phone's browser)
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
+Always write the final report in English, regardless of the device language.
 1. `results/<persona>/report.md`
    - 5-line summary with the device.
    - Issues, most severe first. For each: screenshot number(s), steps to reproduce,
@@ -61,3 +62,4 @@ Write both files with the Write tool (writing through the shell is blocked).
    - The persona's opinion in their own words: would they keep the app? score /10.
 2. `results/<persona>/findings.json`:
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`
+
