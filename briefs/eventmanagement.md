@@ -67,7 +67,7 @@ Always write the final report in English, regardless of the device language.
 
 Login is required; there is no sign-up. On the first screen enter:
 - Username: era
-- Password: era@123
+- Password: era@1234
 Then tap Login. Do not report the missing sign-up as a bug.
 If login fails, report it as a blocker with the exact error text, then stop.
 
