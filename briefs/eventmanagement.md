@@ -37,7 +37,7 @@ Web (the site in the phone's browser)
   all lower case, a longer password, scroll, go back, another button) until you get through.
 - Before you report that a setting does nothing, leave the screen it changes (back to the
   main screen), open that screen again and look. Many apps read settings only when a screen opens.
-- Budget: about 30 actions, then write the report. Use it: stop earlier only if the app
+- Budget: about 70 actions, then write the report. Use it: stop earlier only if the app
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
 
@@ -82,7 +82,7 @@ or hamburger icon. The sections are:
 
 Every section is a CRUD list: records to list, a form to add one, and edit.
 
-Your budget is about 30 actions, so do not skim all sections. Work in this
+Your budget is about 70 actions, so do not skim all sections. Work in this
 order and go deep; stop when the budget runs out.
 
 1. Dashboard: read what it shows. Do the numbers look plausible and fit on screen?
