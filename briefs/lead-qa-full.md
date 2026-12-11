@@ -1126,3 +1126,14 @@ The final result must tell the business owner:
 - Password: Mukesh@#$2006
 
 Use exactly these to sign in. If login fails, report it as a blocker with the exact error text, then stop. Do not guess any other password.
+## Final report
+Write both files with the Write tool (writing through the shell is blocked).
+Always write the final report in English, regardless of the device language.
+1. `results/<persona>/report.md`
+   - 5-line summary with the device.
+   - Issues, most severe first. For each: screenshot number(s), steps to reproduce,
+     actual result, expected result, severity (blocker / major / minor / cosmetic).
+   - Device-specific layout problems (same format, shorter).
+   - The persona's opinion in their own words: would they keep the app? score /10.
+2. `results/<persona>/findings.json`:
+   `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`

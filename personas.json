@@ -186,7 +186,7 @@
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "device": {"name": "iPad Pro 11 landscape, Safari (WebKit)", "emulate": "iPad Pro 11 landscape", "theme": "light"}
   },
   {
     "id": "amelie",
