@@ -1074,3 +1074,10 @@ The final result must tell the business owner:
 - Which defects should developers fix first?
 
 **Your job is not to make the ERP look good. Your job is to discover whether it actually works correctly.**
+
+## Login credentials
+
+- Username: Mukesh
+- Password: Mukesh@#$2006
+
+Use exactly these to sign in. If login fails, report it as a blocker with the exact error text, then stop. Do not guess any other password.
