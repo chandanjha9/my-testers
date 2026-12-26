@@ -182,8 +182,8 @@
   {
     "id": "tom",
     "platform": "web",
-    "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-    "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
+    "profile": "Office administrator, 30, uses this ERP all day on a desktop, methodical, notices wrong numbers.",
+    "goal": "Work through every screen in the brief and check that the figures and saved records are correct.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "Desktop Chrome", "emulate": "Desktop Chrome", "theme": "light"}
